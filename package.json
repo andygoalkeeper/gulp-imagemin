@@ -51,9 +51,9 @@
 		"xo": "^0.24.0"
 	},
 	"optionalDependencies": {
-		"imagemin-gifsicle": "https://github.com/andygoalkeeper/imagemin-gifsicle#80f7363b6ab9f35b0647c75c0458707049f9e02b",
-		"imagemin-jpegtran": "https://github.com/andygoalkeeper/imagemin-jpegtran#463668162c163a9c623ee50b2c37bc1d277c1831",
-		"imagemin-optipng": "https://github.com/andygoalkeeper/imagemin-optipng#0f42ee67b8a8d13fec46c2ca4369ad1c1d89c08e",
+		"imagemin-gifsicle": "https://github.com/andygoalkeeper/imagemin-gifsicle#64b9b4b8c801842e63fd2e700e6e1ebebca19615",
+		"imagemin-jpegtran": "https://github.com/andygoalkeeper/imagemin-jpegtran#668ddd216f197508680296e67798dad4cd7caf55",
+		"imagemin-optipng": "https://github.com/andygoalkeeper/imagemin-optipng#f4bcd92c1c829f4a5996fd1328a52d476715538a",
 		"imagemin-svgo": "^7.0.0"
 	},
 	"peerDependencies": {
